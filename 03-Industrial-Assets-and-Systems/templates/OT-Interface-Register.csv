@@ -1,0 +1,3 @@
+Interface_ID,Asset_ID,Interface_Name,Interface_Type,Addressing_Reference,Network_Segment,Protocols,Direction_Capability,Connected_Peer_Asset_ID,Purpose,Exposure,Evidence_ID,Last_Validated,Confidence,Status
+SYN-IF-001,SYN-PLC-001,Control Ethernet,Ethernet,RESTRICTED-REF-001,SYN-NET-CELL-01,Approved industrial protocol,Bidirectional,SYN-HMI-002,Controller to operator interface,Internal,SYN-EV-001,2026-12-01,High,Verified
+SYN-IF-002,SYN-GW-003,Uplink,Ethernet,RESTRICTED-REF-002,SYN-NET-DMZ-01,Approved telemetry protocol,Bidirectional,SYN-PLC-001,Approved telemetry exchange; exact flow requires validation,Controlled remote,SYN-EV-002,2026-11-20,Medium,Pending validation
