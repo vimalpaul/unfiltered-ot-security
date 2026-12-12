@@ -1,0 +1,3 @@
+Relationship_ID,Source_Asset_ID,Target_Asset_or_Service,Relationship_Type,Direction,Required_Mode,Failure_Consequence,Redundancy,Common_Cause,Recovery_Reference,Owner,Evidence_ID,Confidence,Status
+SYN-REL-001,SYN-PLC-001,SYN-UPS-01,Power dependency,Target supplies source,Normal / startup,Loss of controller power may interrupt control availability,Partial,Shared distribution panel,SYN-REC-001,Electrical Engineering,SYN-EV-003,Medium,Needs review
+SYN-REL-002,SYN-GW-003,SYN-TIME-01,Time synchronization,Target supplies source,Normal,Time drift may affect event correlation and sequence analysis,Unknown,Shared time source,SYN-REC-004,OT Network Team,SYN-EV-004,Low,Reconciliation required
